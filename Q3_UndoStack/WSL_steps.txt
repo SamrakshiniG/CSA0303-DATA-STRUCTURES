@@ -1,0 +1,9 @@
+Task 10 - running valgrind on Windows (WSL)
+1. Start menu > type PowerShell > right-click > Run as administrator
+2. Type:  wsl --install      then restart the laptop
+3. Open "Ubuntu" from the Start menu, create a username and password
+4. In Ubuntu type:  sudo apt update && sudo apt install -y gcc valgrind
+5. In File Explorer open the Q3_UndoStack folder, click the address bar and copy the path
+6. In Ubuntu type:  cd "$(wslpath 'PASTE_THE_PATH_HERE')"
+7. Type:  bash valgrind.sh
+8. Screenshot the three sections of the output

@@ -1,0 +1,25 @@
+BUILDING Admin
+BUILDING Library
+BUILDING CSE_Block
+BUILDING ECE_Block
+BUILDING Mech_Block
+BUILDING Canteen
+BUILDING Hostel
+BUILDING Auditorium
+ROAD Admin Library
+ROAD Admin Auditorium
+ROAD Library CSE_Block
+ROAD CSE_Block ECE_Block
+ROAD ECE_Block Mech_Block
+ROAD Library Canteen
+ROAD Canteen Hostel
+ROAD Mech_Block Canteen
+ROAD Auditorium CSE_Block
+DEPT College -
+DEPT Engineering College
+DEPT Science College
+DEPT CSE Engineering
+DEPT ECE Engineering
+DEPT Mech Engineering
+DEPT Physics Science
+DEPT Maths Science
