@@ -1,4 +1,4 @@
-# CSA03 Data Structures - Assignment 1 (CO1)
+# CSA0303 Data Structures - Assignment 1 (CO1)
 
 Unit I: Basics, ADT, Arrays, Recursion and Performance Analysis
 
@@ -24,4 +24,4 @@ Open a question folder and double-click `run.bat`. Each folder has its own READM
 - [Q5_Arrays](Q5_Arrays): Arrays (seat matrix and sparse grid)
 - [Q6_Recursion](Q6_Recursion): Recursion (factorial, Fibonacci, Towers of Hanoi)
 - [Q7_SearchSort](Q7_SearchSort): Performance analysis of search and sort
-- [Report (PDF)](CSA03_Assignment1_192511172.pdf)
+- [Report (PDF)](CSA0303 Assignment 1-C01 192511172)
