@@ -1,0 +1,12 @@
+101 Arun B 1 30.00
+102 Priya L 1 60.00
+103 Kavya D 1 50.00
+101 Arun L 2 60.00
+104 Rahul B 2 30.00
+102 Priya D 1 50.00
+105 Meena L 60.00
+103 Kavya L 1 60.00
+101 Arun D 1 50.00
+106 Vijay X 1 40.00
+104 Rahul L 1 60.00
+105 Meena D 2 50.00
