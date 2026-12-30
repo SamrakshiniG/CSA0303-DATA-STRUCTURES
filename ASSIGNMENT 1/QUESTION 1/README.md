@@ -1,27 +1,45 @@
-# CSA03 Data Structures - Assignment 1 (CO1)
-
-Unit I: Basics, ADT, Arrays, Recursion and Performance Analysis
-
-Samrakshini G, Register No. 192511172
-Department of Computer Science and Engineering, Saveetha School of Engineering, SIMATS
-
-## Environment
-
-- Operating system: Windows (Question 3 memory checks: Ubuntu on WSL with valgrind)
-- Compiler: gcc (MinGW.org GCC-6.3.0-1) 6.3.0
-- Compile flags: `-std=c99 -Wall -Wextra` (Question 7 also links with `-lm`)
+# Question 3: ADT in C (text editor undo stack)
 
 ## Compile and run
 
-Open a question folder and double-click `run.bat`. Each folder has its own README with the commands, file list and sample output.
+On Windows, double-click `run.bat`, or type in this folder:
 
-## Contents
+```
+gcc -std=c99 -Wall -Wextra -c stack.c
+gcc -std=c99 -Wall -Wextra -c main.c
+gcc -std=c99 -Wall -Wextra stack.o main.o -o main.exe
+gcc -std=c99 -Wall -Wextra stack_linked.c main.c -o main_linked.exe
+gcc -std=c99 -Wall -Wextra leakcheck.c -o leakcheck.exe
+gcc -std=c99 -Wall -Wextra stack.c growth.c -o growth.exe
+gcc -std=c99 -Wall -Wextra -DGROW_BY_10 stack.c growth.c -o growth10.exe
+gcc -std=c99 -Wall -Wextra menu.c -o menu.exe
+menu.exe
+```
 
-- [Q1_MessBilling](Q1_MessBilling): Data, data objects and data structures (hostel mess billing)
-- [Q2_TokenQueue](Q2_TokenQueue): Abstract data types (hospital token queue)
-- [Q3_UndoStack](Q3_UndoStack): ADT in C (text editor undo stack)
-- [Q4_Campus](Q4_Campus): Classification of data structures (smart campus)
-- [Q5_Arrays](Q5_Arrays): Arrays (seat matrix and sparse grid)
-- [Q6_Recursion](Q6_Recursion): Recursion (factorial, Fibonacci, Towers of Hanoi)
-- [Q7_SearchSort](Q7_SearchSort): Performance analysis of search and sort
-- [Report (PDF)](CSA03_Assignment1_192511172.pdf)
+On Ubuntu/WSL: `bash build.sh` or `make`, and `bash valgrind.sh` for the memory checks. See WSL_steps.txt.
+
+The program shows a menu. Enter a task number from 1 to 12, or 0 to exit.
+
+## Files
+
+- `Makefile`: build or run script
+- `WSL_steps.txt`: notes
+- `bad.c`: deliberately does not compile (shows encapsulation)
+- `build.sh`: build or run script
+- `edits.txt`: input file
+- `growth.c`: C source
+- `leakcheck.c`: C source
+- `main.c`: C source
+- `menu.c`: C source
+- `run.bat`: build or run script
+- `stack.c`: C source
+- `stack.h`: header file
+- `stack_linked.c`: C source
+- `stack_stats.h`: header file
+- `valgrind.sh`: build or run script
+
+## Sample output
+
+![Sample output](screenshots/task01.png)
+
+All screenshots are in the [screenshots](screenshots) folder.
